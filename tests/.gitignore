@@ -1,0 +1,8 @@
+# Résultats des tests JMeter
+results/
+*.jtl
+*.csv
+
+# Rapports HTML générés
+*-report/
+
